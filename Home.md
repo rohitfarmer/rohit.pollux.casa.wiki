@@ -1,7 +1,8 @@
 # List of Gemini websites
 
-## Gemini search engine
-[gemini://geminispace.info/](gemini://geminispace.info/)
+## General purpose
+- Gemini search engine: [gemini://geminispace.info/](gemini://geminispace.info/)
+- Feed aggregator" [gemini://warmedal.se/~antenna/](gemini://warmedal.se/~antenna/)
 
 ## Blogs and personal websites
 - Ben's website: [gemini://kwiecien.us/](gemini://kwiecien.us/)
