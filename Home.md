@@ -7,4 +7,5 @@
 ## Blogs and personal websites
 - Ben's website: [gemini://kwiecien.us/](gemini://kwiecien.us/)
 - Silas S. Brown’s Gemini capsule ( computer scientist at Cambridge University): [gemini://gemini.ctrl-c.club/~ssb22/](gemini://gemini.ctrl-c.club/~ssb22/)
+- StackSmith's basement: [gemini://gemini.ctrl-c.club/~stack/](gemini://gemini.ctrl-c.club/~stack/)
 
